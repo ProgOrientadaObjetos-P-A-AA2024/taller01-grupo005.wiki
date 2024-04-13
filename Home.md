@@ -3,3 +3,4 @@
 
 
 ### Imagen: Cuadro Sinoptico acerca de la Evolución de los paradigmas de programación
+Bibliografía: López L., (2013) Metodología de la programación orientada a objetos - 2da. Ed.
